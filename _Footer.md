@@ -1,0 +1,1 @@
+**BlindVault** — C++20 Zero-Knowledge RegTech Storage Gateway & mTLS 1.3 Transfer Engine | [Repository](https://github.com/OmarAhmedTHE25th/BlindVault) | [Security Policy](https://github.com/OmarAhmedTHE25th/BlindVault/blob/main/SECURITY.md) | [blindvault-control](https://github.com/OmarAhmedTHE25th/BlindVault-Control) | MIT License
